@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seu Nome – Portfólio</title>
+  <meta name="description" content="Portfólio pessoal de Seu Nome">
+  <style>
+    :root{
+      --bg:#0f172a;/*slate-900*/
+      --card:#111827ee;/*gray-900*/
+      --text:#e5e7eb;/*gray-200*/
+      --muted:#9ca3af;/*gray-400*/
+      --accent:#38bdf8;/*sky-400*/
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial;line-height:1.6;background:linear-gradient(180deg,#0b1220 0%,#0f172a 100%);color:var(--text)}
+    header,section,footer{max-width:1000px;margin:0 auto;padding:24px}
+    .nav{position:sticky;top:0;background:#0b1220aa;backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid #1f2937}
+    .row{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+    .grow{flex:1}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .btn{display:inline-block;padding:12px 18px;border-radius:999px;background:var(--accent);color:#06121b;font-weight:700;text-decoration:none}
+    .btn:hover{filter:brightness(1.05)}
+    .hero{display:grid;grid-template-columns:1.2fr 0.8fr;gap:32px;align-items:center;padding-top:36px}
+    .card{background:var(--card);border:1px solid #1f2937;border-radius:16px;padding:20px;box-shadow:0 10px 30px #0004}
+    .tag{display:inline-block;border:1px solid #1f2937;border-radius:999px;padding:6px 12px;margin:6px 6px 0 0;color:var(--muted)}
+    h1{font-size:44px;line-height:1.15;margin:0 0 10px}
+    h2{font-size:26px;margin:8px 0 4px}
+    h3{margin:0 0 6px}
+    p{margin:0 0 10px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .list{display:grid;gap:10px}
+    ul{margin:0;padding-left:18px;color:var(--muted)}
+    .avatar{width:140px;height:140px;border-radius:16px;object-fit:cover;border:2px solid #1f2937}
+    .footer{color:#6b7280;border-top:1px solid #1f2937;margin-top:24px}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <header class="row">
+      <div class="grow"><strong>Seu Nome</strong> · <span style="color:#9ca3af">Economia · Dados · Políticas Públicas</span></div>
+      <div class="row">
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </header>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Economia regional, dados e impacto público</h1>
+        <p>Eu sou <strong>Seu Nome</strong>, economista especializado em dados, avaliação de políticas e desenvolvimento regional. Trabalho com RAIS/PNAD, indicadores e visualização para apoiar decisões baseadas em evidências.</p>
+        <div style="margin-top:14px" class="row">
+          <a class="btn" href="#contato">Fale comigo</a>
+          <a href="CV.pdf">Baixar CV</a>
+        </div>
+        <div style="margin-top:12px">
+          <span class="tag">R · Power BI</span>
+          <span class="tag">Econometria</span>
+          <span class="tag">Políticas públicas</span>
+          <span class="tag">Território & APLs</span>
+        </div>
+      </div>
+      <div class="card">
+        <img class="avatar" src="https://images.unsplash.com/photo-1544006659-f0b21884ce1d?w=400" alt="Foto do autor">
+        <h3>Projetos em destaque</h3>
+        <ul>
+          <li>Impacto das titulações da UNESCO em BH</li>
+          <li>Observatório do Turismo · painéis e métodos</li>
+          <li>WACC e modelagem econômico-financeira</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Painel de Mercado de Trabalho</h3>
+          <p>Séries RAIS/PNAD, indicadores e mapas. Acesso público e documentação metodológica.</p>
+          <p><a href="#">Ver repositório</a></p>
+        </article>
+        <article class="card">
+          <h3>Nota Técnica – Complexidade Econômica</h3>
+          <p>Análise de pauta exportadora, caminhos de diversificação e implicações regionais.</p>
+          <p><a href="#">Ler nota</a></p>
+        </article>
+        <article class="card">
+          <h3>Modelagem de Concessões</h3>
+          <p>WACC, VPL/TIR e cenários de reequilíbrio econômico-financeiro.</p>
+          <p><a href="#">Resumo técnico</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <h2>Sobre</h2>
+      <div class="card">
+        <p>Pesquisador com foco em economia regional, aglomerados produtivos e políticas de trabalho e educação. Experiência em construção de bases, scripts reprodutíveis, documentação metodológica e visualização de dados para gestão pública.</p>
+      </div>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <div class="card list">
+        <p>Email: <a href="mailto:seunome@email.com">seunome@email.com</a></p>
+        <p>LinkedIn: <a href="#">linkedin.com/in/seuusuario</a></p>
+        <p>GitHub: <a href="#">github.com/seuusuario</a></p>
+        <p>Belotur/Observatório: <a href="#">portfólio institucional</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <section>
+      <small>© <span id="y"></span> Seu Nome. Feito com HTML/CSS simples e hospedado gratuitamente.</small>
+    </section>
+  </footer>
+
+  <script>document.getElementById("y").textContent = new Date().getFullYear()</script>
+</body>
+</html>
